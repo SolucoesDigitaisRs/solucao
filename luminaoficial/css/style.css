@@ -230,16 +230,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #B38A
 .product-carousel-arrow:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 @media(max-width:1000px){.product-grid .product-card{flex-basis:calc((100% - 40px)/3)}}
 @media(max-width:760px){.product-grid{gap:12px;touch-action:auto}.product-grid .product-card{flex-basis:calc((100% - 12px)/2)}.product-image{height:170px}.product-body{padding:14px}.product-body p{font-size:12px}.product-carousel-arrow{display:none}}
-@media(max-width:450px){
-  .product-grid{gap:12px}
-  .product-grid .product-card{flex-basis:min(76vw,270px)}
-  .product-image{height:145px}
-  .product-body{padding:12px}
-  .product-body h3{font-size:15px;margin:5px 0}
-  .product-body p{font-size:11px;line-height:1.45;min-height:32px}
-  .product-footer{gap:8px;margin-top:10px}
-  .product-footer button{padding:7px 9px;font-size:11px;white-space:nowrap}
-  .product-price{font-size:12px}
+@media(max-width:760px){
+  .product-rows{gap:14px}
+  .product-grid,
+  .product-grid.is-mobile-carousel{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
+    width:100%;
+    overflow:visible;
+    padding:2px 0 8px;
+    scroll-snap-type:none;
+    touch-action:pan-y;
+  }
+  .product-grid .product-card,
+  .product-grid.is-mobile-carousel .product-card{
+    display:flex;
+    flex:initial;
+    flex-direction:column;
+    width:100%;
+    min-width:0;
+    scroll-snap-align:none;
+    border-color:#E8E1D5;
+    border-radius:14px;
+  }
+  .product-image{width:100%;height:auto;aspect-ratio:1/1}
+  .product-body{display:flex;flex:1;flex-direction:column;min-width:0;padding:12px}
+  .product-body .product-category{font-size:9px;line-height:1.3}
+  .product-body h3{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;min-height:2.3em;font-size:14px;line-height:1.15;margin:6px 0}
+  .product-body p{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;min-height:0;font-size:11px;line-height:1.4}
+  .product-footer{align-items:stretch;flex-direction:column;gap:8px;margin-top:auto;padding-top:10px}
+  .product-price{font-size:14px;line-height:1.25;white-space:normal}
+  .product-footer button{width:100%;padding:8px 7px;font-size:11px;white-space:nowrap}
+  .product-carousel-arrow{display:none}
 }
 
 
