@@ -1,43 +1,67 @@
-# Site principal — imagens ajustadas + camadas de proteção
+# Site principal — ServiçosPRO Web em destaque
 
-Pacote: `site-principal-imagens-protecao.zip`
-Site: https://solucoesdigitaisrs.com.br
+Pacote do site principal **solucoesdigitaisrs.com.br**, já com SEO, imagens
+corrigidas e camadas de proteção das entregas anteriores, mais o novo
+destaque do ServiçosPRO Web. **Nada foi publicado** — este pacote é para
+publicar onde o site principal já é publicado hoje (GitHub Pages).
 
-## O que foi ajustado
+## O que entrou
 
-### 1. Imagens quebradas corrigidas
-As duas imagens que estavam faltando foram criadas de novo, em grafite e âmbar, nos mesmos caminhos — os cartões voltam a funcionar sem mexer no HTML:
+Um cartão **“Projeto em destaque” do ServiçosPRO Web** em grafite e âmbar
+(as cores do sistema), logo acima dos cartões dos aplicativos Android,
+com a arte aprovada do post de 23/12 (tela real de entrada, sem redesenho)
+e texto curto: sistema na nuvem para prestador de serviço, agenda,
+orçamentos, laudo técnico, assinatura do cliente e financeiro,
+**14 dias grátis**, depois **R$ 29,90/mês**.
 
-- `assets/projetos/sites-comerciais.jpg` — arte de site comercial (janela de navegador, "Sua empresa na internet")
-- `assets/projetos/cardapio-pizzaria.jpg` — arte de cardápio online de pizzaria (pizza + celular com cardápio e botão de WhatsApp)
+Botões do cartão:
 
-Confira visualmente: se preferir as imagens originais depois, é só substituir os arquivos mantendo os nomes.
-Varredura feita: nenhum outro arquivo local referenciado pelas páginas está faltando neste pacote.
+1. **Conhecer o ServiçosPRO Web** → página de apresentação
+   (`servicospro.solucoesdigitaisrs.com.br/apresentacao.html`)
+2. **Acessar o sistema** → direto para
+   `https://servicospro.solucoesdigitaisrs.com.br/`
+3. Selo **“EM BREVE NA Google Play”** — só o selo, sem link, porque o
+   aplicativo do Web ainda não está na loja. Quando sair, o selo vira
+   botão com o link oficial (já deixado preparado no código-fonte).
+   Não confundir com o Serviços Pro Android off-line, que já está na
+   Play e continua com o botão dele logo abaixo.
 
-### 2. Camadas contra curioso vendo o código-fonte
-- **Código minificado:** HTML, CSS e JS entregues compactados, sem comentários e sem espaços — ilegível de relance para quem abrir.
-- **Botão direito desativado** nas áreas comuns da página, com aviso discreto "Conteúdo protegido — EC Soluções Digitais RS". Links, área de contato e campos continuam normais (toque longo no celular para ligar/WhatsApp segue funcionando).
-- **Teclas de inspeção bloqueadas** como dissuasão: F12, Ctrl+Shift+I/J/C, Ctrl+U e Ctrl+S mostram o mesmo aviso.
-- **Imagens protegidas do arrastar** e com camada transparente sobre os cartões de projeto.
-- **Sem comentários nem dados internos** nos arquivos públicos; conferido que não há chave, token ou dado privado no site principal.
-- **SEO preservado:** título, descrição, canonical, Open Graph, JSON-LD, robots.txt e sitemap.xml continuam presentes após a minificação.
-
-### Cabeçalhos de segurança
-O site principal está hospedado no GitHub Pages (identificado pelos cabeçalhos do servidor), que **não permite** arquivo de configuração tipo `.htaccess` nem cabeçalhos personalizados. Por isso essa camada não entrou — não é esquecimento, é limite da hospedagem atual. Se um dia migrar para hospedagem própria/Cloudflare, dá para adicionar.
-
-## ⚠️ Limite honesto da proteção (importante)
-Essas camadas **afastam o curioso casual**, que é o pedido. Elas **não impedem** quem entende de programação: código de página pública sempre pode ser visto por outros caminhos (o navegador precisa receber o código para mostrar a página). Isso vale para qualquer site do mundo, inclusive os grandes.
-
-A regra de verdade é: **segredo nunca vai para página pública**. E nisso tu estás bem: no ServiçosPRO Web, os dados dos prestadores ficam protegidos pelas regras do Firestore e pelo login — o que aparece no código é só a "vitrine", não os dados de ninguém.
+Também entrou o ServiçosPRO Web nos dados estruturados do Google
+(JSON-LD), só com fatos reais (nome, endereço da apresentação e preço),
+sem avaliação inventada.
 
 ## Como publicar
-1. Extrai o zip por cima da pasta do site principal (a mesma de onde tu publicas hoje), substituindo os arquivos.
-2. Publica do jeito de sempre (GitHub Pages).
-3. Aguarda alguns minutos e confere:
-   - https://solucoesdigitaisrs.com.br — cartões "Sites comerciais" e "Pizzarias & delivery" com imagem
-   - Botão direito na página mostra o aviso de conteúdo protegido
-   - Links de WhatsApp e contato funcionando normalmente
-   - https://solucoesdigitaisrs.com.br/robots.txt e /sitemap.xml abrindo
 
-## Versão legível guardada
-Como o pacote público vai minificado, a versão legível (para futuras edições) ficou guardada na workspace do Xará em `~/workspace/servicos-pro/site-principal-fonte-legivel/`. Quando quiseres mexer no site, pede a partir dela — não edita direto o arquivo minificado.
+1. Extraia o zip.
+2. Publique **todo o conteúdo** da pasta no mesmo lugar onde o site
+   principal já é publicado hoje, substituindo os arquivos atuais.
+   (O arquivo LEIA-ME.md pode ir junto ou ficar de fora, não faz
+   diferença para o site.)
+3. Não misture com a pasta do ServiçosPRO Web: este pacote é só do
+   site principal.
+
+## Como conferir depois de publicar
+
+1. Abra https://solucoesdigitaisrs.com.br/ e role até depois da seção
+   de serviços: o cartão grafite/âmbar do ServiçosPRO Web aparece
+   antes dos cartões dos aplicativos Android.
+2. Clique em **Conhecer o ServiçosPRO Web**: tem que abrir a página de
+   apresentação.
+3. Volte e clique em **Acessar o sistema**: tem que abrir a tela de
+   entrada do ServiçosPRO Web.
+4. O selo **“Em breve na Google Play”** não clica — é de propósito,
+   até o aplicativo sair na loja.
+5. No celular, o cartão empilha (imagem em cima, texto e botões embaixo,
+   botões em largura total).
+
+## Proteção e SEO (continuam como antes)
+
+Código minificado na entrega, botão direito e atalhos de inspeção
+desativados como dissuasão casual, imagens sem arrastar — afastam o
+curioso, sem prometer bloqueio absoluto (código de página pública
+sempre pode ser visto por quem entende). SEO intacto: título,
+descrição, compartilhamento, robots e mapa do site.
+
+A versão legível do código fica guardada com o Xará em
+`~/workspace/servicos-pro/site-principal-fonte-legivel/` para as
+próximas edições — esta entrega é a versão minificada.
